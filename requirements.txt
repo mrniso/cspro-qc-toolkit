@@ -1,0 +1,7 @@
+openpyxl>=3.1
+pandas>=1.5
+geopandas>=0.14
+shapely>=2.0
+folium>=0.14
+# optional: read .xlsb files in csdb_extractor_gui.py
+pyxlsb
