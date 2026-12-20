@@ -1,0 +1,30 @@
+# never commit census / survey data
+*.csdb
+*.csdb-*
+*.db
+*.sqlite
+*.xlsx
+*.xlsm
+*.xlsb
+*.xls
+*.csv
+*.csv.gz
+*.gz
+*.tsv
+*.sav
+*.kml
+*.geojson
+*.mbtiles
+ea_list*.txt
+
+# tool settings saved next to the scripts
+ea_checker_settings.json
+
+# Python
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.venv/
+venv/
